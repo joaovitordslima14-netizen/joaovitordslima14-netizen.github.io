@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Olimpios Barbearia — Demonstração</title>
+<meta name="description" content="Demonstração pública do Olimpios, sistema de agendamento para barbearia desenvolvido por João Vitor Lima. Dados fictícios.">
+<style>
+:root{--bg:#101114;--panel:#1a1b20;--panel2:#22232a;--line:#2e2f38;--text:#f2f0ea;--muted:#a7a49b;--gold:#c9a24b;--gold2:#e6c87a;--ok:#3fae6a;--warn:#d98a3d;--bad:#d9534f;--info:#4b8fc9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--gold2)}
+.demo-banner{background:linear-gradient(90deg,#3a2f14,#57451b,#3a2f14);color:#ffe9b0;text-align:center;padding:9px 14px;font-size:.92rem;border-bottom:1px solid var(--gold)}
+.demo-banner b{text-transform:uppercase;letter-spacing:.04em}
+header{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:1px solid var(--line);background:var(--panel)}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:22px;color:var(--gold2)}
+.brand h1{margin:0;font-size:1.35rem;letter-spacing:.02em}.brand small{color:var(--muted)}
+.login-chip{border:1px solid var(--line);background:var(--panel2);border-radius:10px;padding:8px 12px;font-size:.88rem;color:var(--muted)}
+.login-chip b{color:var(--text)}
+nav.tabs{display:flex;gap:8px;flex-wrap:wrap;padding:14px 22px 0}
+nav.tabs button{background:var(--panel);color:var(--muted);border:1px solid var(--line);border-bottom:none;border-radius:10px 10px 0 0;padding:11px 18px;font-size:1rem;cursor:pointer}
+nav.tabs button[aria-selected="true"]{background:var(--panel2);color:var(--gold2);font-weight:700}
+main{padding:0 22px 30px}
+section.view{display:none;background:var(--panel2);border:1px solid var(--line);border-radius:0 12px 12px 12px;padding:20px}
+section.view.active{display:block}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:16px}
+label{font-size:.85rem;color:var(--muted);display:flex;flex-direction:column;gap:5px}
+select,input[type=date],input[type=text],input[type=tel]{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 11px;font-size:1rem}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:18px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}.kpi b{font-size:1.7rem;color:var(--gold2);display:block}.kpi span{color:var(--muted);font-size:.9rem}
+table{width:100%;border-collapse:collapse}th,td{padding:11px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+th{color:var(--muted);font-size:.82rem;text-transform:uppercase;letter-spacing:.05em}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:.8rem;font-weight:600}
+.pill.cliente{background:#173a26;color:#7fd6a4}.pill.barbearia{background:#3a2f14;color:var(--gold2)}.pill.cancelado{background:#3d1a1a;color:#f0a3a0}
+button.act{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:8px;padding:6px 12px;cursor:pointer}
+button.act:hover{border-color:var(--bad);color:#f0a3a0}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px;margin:14px 0}
+.slot{background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:13px 6px;font-size:1rem;cursor:pointer}
+.slot:hover:not(:disabled){border-color:var(--gold)}
+.slot.sel{background:var(--gold);color:#191407;font-weight:800;border-color:var(--gold)}
+.slot:disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+.btn-primary{background:var(--gold);color:#191407;border:none;border-radius:10px;padding:13px 26px;font-size:1.05rem;font-weight:800;cursor:pointer}
+.btn-primary:disabled{opacity:.45;cursor:not-allowed}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h3{margin-top:0;color:var(--gold2)}
+.bar-row{display:grid;grid-template-columns:150px 1fr 44px;gap:10px;align-items:center;margin:9px 0}
+.bar-track{background:var(--panel2);border-radius:6px;height:14px;overflow:hidden}.bar-fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.msg{border-radius:10px;padding:13px 16px;margin:14px 0;display:none}
+.msg.ok{display:block;background:#173a26;color:#a9e8c2;border:1px solid var(--ok)}
+.empty{color:var(--muted);padding:22px;text-align:center}
+footer{padding:20px 22px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media(max-width:640px){th:nth-child(5),td:nth-child(5){display:none}.bar-row{grid-template-columns:110px 1fr 40px}}
+</style>
+</head>
+<body>
+<div class="demo-banner"><b>Demonstração — dados fictícios.</b> Nenhum cliente real aqui: explore, agende e cancele à vontade; nada sai do seu navegador.</div>
+<header>
+  <div class="brand"><div class="logo">Ω</div><div><h1>Olimpios Barbearia</h1><small>Sistema de agendamento online · agenda em tempo real · relatórios</small></div></div>
+  <div class="login-chip">Acesso demo liberado, sem login.<br>Conta de exemplo: <b>demo@olimpios.app</b> / <b>demo123</b></div>
+</header>
+<nav class="tabs" role="tablist">
+  <button role="tab" aria-selected="true" data-view="agenda">Agenda do dia</button>
+  <button role="tab" aria-selected="false" data-view="agendar">Agendar (visão do cliente)</button>
+  <button role="tab" aria-selected="false" data-view="relatorios">Relatórios</button>
+  <button role="tab" aria-selected="false" data-view="cancelamentos">Histórico de Cancelamentos</button>
+</nav>
+<main>
+<section class="view active" id="view-agenda">
+  <div class="controls">
+    <label>Data<input type="date" id="data-agenda"></label>
+    <label>Profissional<select id="filtro-barbeiro"><option value="todos">Todos</option></select></label>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <div style="overflow-x:auto"><table>
+    <thead><tr><th>Horário</th><th>Cliente</th><th>Serviço</th><th>Profissional</th><th>Origem</th><th></th></tr></thead>
+    <tbody id="agenda-body"></tbody>
+  </table></div>
+  <p class="empty" id="agenda-vazia" hidden>Nenhum agendamento nesta data. Use a aba “Agendar” para criar um.</p>
+</section>
+
+<section class="view" id="view-agendar">
+  <h2 style="margin-top:0">Agende seu horário</h2>
+  <p style="color:var(--muted)">É assim que o cliente agenda sozinho, 24h, sem mandar mensagem: escolhe profissional, serviço, data e horário livre.</p>
+  <div class="controls">
+    <label>Profissional<select id="bk-barbeiro"></select></label>
+    <label>Serviço<select id="bk-servico"></select></label>
+    <label>Data<input type="date" id="bk-data"></label>
+    <label>Seu nome<input type="text" id="bk-nome" placeholder="Ex.: Carlos Mendes"></label>
+    <label>Telefone<input type="tel" id="bk-tel" placeholder="(51) 99999-0000"></label>
+  </div>
+  <div class="slots" id="bk-slots"></div>
+  <div class="msg ok" id="bk-msg"></div>
+  <button class="btn-primary" id="bk-confirmar" disabled>Confirmar agendamento</button>
+  <p style="color:var(--muted);font-size:.9rem">Domingo a barbearia não abre. Horários riscados já estão ocupados.</p>
+</section>
+
+<section class="view" id="view-relatorios">
+  <h2 style="margin-top:0">Relatórios e dashboards</h2>
+  <div class="kpis" id="rel-kpis"></div>
+  <div class="grid2">
+    <div class="card"><h3>Atendimentos por serviço (mês)</h3><div id="rel-servicos"></div></div>
+    <div class="card"><h3>Atendimentos por profissional (mês)</h3><div id="rel-barbeiros"></div></div>
+  </div>
+</section>
+
+<section class="view" id="view-cancelamentos">
+  <h2 style="margin-top:0">Histórico de Cancelamentos</h2>
+  <p style="color:var(--muted)">Quando o cliente cancela o próprio horário, o registro fica guardado para a administração — mesmo que o agendamento saia da agenda. Cancele um horário na aba Agenda e veja ele aparecer aqui.</p>
+  <div style="overflow-x:auto"><table>
+    <thead><tr><th>Cliente</th><th>Serviço</th><th>Profissional</th><th>Horário cancelado</th><th>Cancelado em</th></tr></thead>
+    <tbody id="canc-body"></tbody>
+  </table></div>
+  <p class="empty" id="canc-vazio" hidden>Nenhum cancelamento registrado ainda nesta demonstração.</p>
+</section>
+</main>
+<footer>
+  Demonstração do <b>Olimpios</b>, sistema real desenvolvido por <a href="https://joaovitordslima14-netizen.github.io/">João Vitor Lima</a> —
+  no app de produção: Python/Flask, Flask-SocketIO (tempo real), SQLAlchemy/PostgreSQL, autenticação, recuperação de senha e deploy automático.
+  Esta página é uma réplica interativa com dados fictícios, para você testar o fluxo sem tocar nos dados reais da barbearia.
+</footer>
+<script>
+const BARBEIROS=[{id:1,nome:"Rafael Costa"},{id:2,nome:"Bruno Almeida"},{id:3,nome:"Thiago Santos"}];
+const SERVICOS=[{nome:"Corte Tradicional",preco:25,dur:30},{nome:"Corte Degradê",preco:30,dur:30},{nome:"Barba",preco:20,dur:30},{nome:"Cabelo e barba",preco:50,dur:60},{nome:"Sobrancelha",preco:5,dur:15}];
+const HORARIOS=["09:00","09:30","10:00","10:30","11:00","11:30","13:00","13:30","14:00","14:30","15:00","15:30","16:00","16:30","17:00","17:30","18:00","18:30"];
+const iso=d=>d.toISOString().slice(0,10);
+const hoje=new Date(); const hojeISO=iso(hoje);
+let seq=100;
+let agendamentos=[];
+let cancelamentos=[
+ {cliente:"Marcos Vieira",telefone:"(51) 98888-1111",servico:"Corte Degradê",barbeiro:"Rafael Costa",data:hojeISO,hora:"08:30",canceladoEm:"hoje, 07:42"},
+];
+function semear(){
+  const nomes=[["Carlos Mendes","Corte Degradê",1,"09:00","cliente"],["Felipe Rocha","Barba",2,"09:30","cliente"],
+   ["André Lima","Cabelo e barba",1,"10:00","barbearia"],["Lucas Prado","Corte Tradicional",3,"10:30","cliente"],
+   ["Gustavo Reis","Corte Degradê",2,"11:00","cliente"],["Pedro H. Souza","Sobrancelha",3,"13:00","barbearia"],
+   ["Renan Duarte","Corte Tradicional",1,"14:00","cliente"],["Vitor Hugo","Cabelo e barba",2,"15:00","cliente"],
+   ["Matheus Klein","Barba",3,"16:00","cliente"],["Diego Farias","Corte Degradê",1,"17:00","barbearia"]];
+  agendamentos=nomes.map(([cliente,servico,bid,hora,origem])=>({id:seq++,cliente,telefone:"(51) 99999-0000",servico,barbeiroId:bid,data:hojeISO,hora,origem}));
+}
+semear();
+const $=s=>document.querySelector(s);
+const nomeBarbeiro=id=>(BARBEIROS.find(b=>b.id===+id)||{}).nome||"—";
+const precoServico=n=>(SERVICOS.find(s=>s.nome===n)||{}).preco||0;
+const fmtData=d=>d.split("-").reverse().join("/");
+
+/* abas */
+document.querySelectorAll("nav.tabs button").forEach(btn=>btn.addEventListener("click",()=>{
+  document.querySelectorAll("nav.tabs button").forEach(b=>b.setAttribute("aria-selected",b===btn));
+  document.querySelectorAll("section.view").forEach(v=>v.classList.toggle("active",v.id==="view-"+btn.dataset.view));
+  if(btn.dataset.view==="relatorios")renderRelatorios();
+}));
+
+/* selects */
+BARBEIROS.forEach(b=>{ $("#filtro-barbeiro").insertAdjacentHTML("beforeend",`<option value="${b.id}">${b.nome}</option>`);
+  $("#bk-barbeiro").insertAdjacentHTML("beforeend",`<option value="${b.id}">${b.nome}</option>`); });
+SERVICOS.forEach(s=>$("#bk-servico").insertAdjacentHTML("beforeend",`<option value="${s.nome}">${s.nome} — R$ ${s.preco},00 (${s.dur} min)</option>`));
+$("#data-agenda").value=hojeISO; $("#bk-data").value=hojeISO;
+$("#bk-data").min=hojeISO;
+
+/* agenda */
+function renderAgenda(){
+  const data=$("#data-agenda").value||hojeISO, filtro=$("#filtro-barbeiro").value;
+  const lista=agendamentos.filter(a=>a.data===data&&(filtro==="todos"||a.barbeiroId===+filtro))
+    .sort((a,b)=>a.hora.localeCompare(b.hora));
+  $("#agenda-body").innerHTML=lista.map(a=>`<tr><td><b>${a.hora}</b></td><td>${a.cliente}</td><td>${a.servico}</td>
+    <td>${nomeBarbeiro(a.barbeiroId)}</td><td><span class="pill ${a.origem}">${a.origem==="cliente"?"Pelo cliente":"Pela barbearia"}</span></td>
+    <td><button class="act" data-cancelar="${a.id}">Cancelar</button></td></tr>`).join("");
+  $("#agenda-vazia").hidden=lista.length>0;
+  const doDia=agendamentos.filter(a=>a.data===data);
+  const receita=doDia.reduce((s,a)=>s+precoServico(a.servico),0);
+  const viaCliente=doDia.length?Math.round(100*doDia.filter(a=>a.origem==="cliente").length/doDia.length):0;
+  $("#kpis").innerHTML=`<div class="kpi"><b>${doDia.length}</b><span>agendamentos no dia</span></div>
+    <div class="kpi"><b>R$ ${receita},00</b><span>receita prevista do dia</span></div>
+    <div class="kpi"><b>${viaCliente}%</b><span>agendados pelo próprio cliente</span></div>
+    <div class="kpi"><b>${BARBEIROS.length}</b><span>profissionais ativos</span></div>`;
+  document.querySelectorAll("[data-cancelar]").forEach(b=>b.addEventListener("click",()=>cancelar(+b.dataset.cancelar)));
+}
+function cancelar(id){
+  const a=agendamentos.find(x=>x.id===id); if(!a)return;
+  agendamentos=agendamentos.filter(x=>x.id!==id);
+  cancelamentos.unshift({cliente:a.cliente,telefone:a.telefone,servico:a.servico,barbeiro:nomeBarbeiro(a.barbeiroId),
+    data:a.data,hora:a.hora,canceladoEm:"agora mesmo"});
+  renderAgenda(); renderCancelamentos(); renderSlots();
+}
+$("#data-agenda").addEventListener("change",renderAgenda);
+$("#filtro-barbeiro").addEventListener("change",renderAgenda);
+
+/* agendar */
+let slotSel=null;
+function renderSlots(){
+  const bid=+$("#bk-barbeiro").value, data=$("#bk-data").value||hojeISO;
+  const domingo=new Date(data+"T12:00:00").getDay()===0;
+  const ocupados=new Set(agendamentos.filter(a=>a.data===data&&a.barbeiroId===bid).map(a=>a.hora));
+  slotSel=null; $("#bk-confirmar").disabled=true;
+  $("#bk-slots").innerHTML=domingo?`<p class="empty">Domingo a barbearia não abre — escolha outro dia.</p>`
+    :HORARIOS.map(h=>`<button class="slot" data-hora="${h}" ${ocupados.has(h)?"disabled":""}>${h}</button>`).join("");
+  document.querySelectorAll(".slot:not(:disabled)").forEach(s=>s.addEventListener("click",()=>{
+    document.querySelectorAll(".slot").forEach(x=>x.classList.toggle("sel",x===s));
+    slotSel=s.dataset.hora; $("#bk-confirmar").disabled=false;
+  }));
+}
+["bk-barbeiro","bk-data"].forEach(id=>$("#"+id).addEventListener("change",renderSlots));
+$("#bk-confirmar").addEventListener("click",()=>{
+  const nome=$("#bk-nome").value.trim()||"Cliente demonstração";
+  const novo={id:seq++,cliente:nome,telefone:$("#bk-tel").value.trim()||"(51) 99999-0000",
+    servico:$("#bk-servico").value,barbeiroId:+$("#bk-barbeiro").value,data:$("#bk-data").value,hora:slotSel,origem:"cliente"};
+  agendamentos.push(novo);
+  const msg=$("#bk-msg");
+  msg.textContent=`Agendado! ${nome}, ${novo.servico} com ${nomeBarbeiro(novo.barbeiroId)} em ${fmtData(novo.data)} às ${novo.hora}. Veja na aba “Agenda do dia”.`;
+  msg.classList.add("ok");
+  $("#data-agenda").value=novo.data;
+  renderAgenda(); renderSlots();
+});
+
+/* relatórios (mês fictício + agenda atual) */
+function renderRelatorios(){
+  const baseServ={"Corte Degradê":82,"Corte Tradicional":64,"Barba":54,"Cabelo e barba":67,"Sobrancelha":21};
+  agendamentos.forEach(a=>{ if(baseServ[a.servico]!==undefined) baseServ[a.servico]++; });
+  const baseBarb={"Rafael Costa":118,"Bruno Almeida":96,"Thiago Santos":74};
+  agendamentos.forEach(a=>{ baseBarb[nomeBarbeiro(a.barbeiroId)]++; });
+  const total=Object.values(baseServ).reduce((s,v)=>s+v,0);
+  const receita=Object.entries(baseServ).reduce((s,[n,q])=>s+q*precoServico(n),0);
+  $("#rel-kpis").innerHTML=`<div class="kpi"><b>${total}</b><span>atendimentos no mês</span></div>
+    <div class="kpi"><b>R$ ${receita.toLocaleString("pt-BR")},00</b><span>receita do mês</span></div>
+    <div class="kpi"><b>${cancelamentos.length}</b><span>cancelamentos registrados</span></div>`;
+  const barras=obj=>{const max=Math.max(...Object.values(obj));
+    return Object.entries(obj).sort((a,b)=>b[1]-a[1]).map(([n,v])=>
+    `<div class="bar-row"><span>${n}</span><div class="bar-track"><div class="bar-fill" style="width:${Math.round(100*v/max)}%"></div></div><b>${v}</b></div>`).join("");};
+  $("#rel-servicos").innerHTML=barras(baseServ);
+  $("#rel-barbeiros").innerHTML=barras(baseBarb);
+}
+
+/* cancelamentos */
+function renderCancelamentos(){
+  $("#canc-body").innerHTML=cancelamentos.map(c=>`<tr><td>${c.cliente}<br><small style="color:var(--muted)">${c.telefone}</small></td>
+    <td>${c.servico}</td><td>${c.barbeiro}</td><td>${fmtData(c.data)} às ${c.hora}</td>
+    <td><span class="pill cancelado">${c.canceladoEm}</span></td></tr>`).join("");
+  $("#canc-vazio").hidden=cancelamentos.length>0;
+}
+renderAgenda(); renderSlots(); renderCancelamentos();
+</script>
+</body>
+</html>
