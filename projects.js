@@ -29,7 +29,7 @@ window.PROJECTS = [
       "Configuração de horários de atendimento",
     ],
     stack: ["Python", "Flask", "Flask-SocketIO", "SQLAlchemy", "PostgreSQL", "Gunicorn", "HTML/CSS/JS"],
-    link: null,
+    link: { url: "https://joaovitordslima14-netizen.github.io/demo/olimpios/", label: "Abrir demo ao vivo" },
     logo: "media/olimpios-logo.png",
     mock: "olimpios",
     media: [],
