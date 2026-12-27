@@ -1,0 +1,157 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 4883 >>
+stream
+BT /F1 9.5 Tf 42 800 Td 13.2 TL
+(                             JO\303O VITOR DOS SANTOS LIMA) Tj
+T*
+(            DESENVOLVIMENTO DE SOFTWARE | CI\312NCIA E AN\301LISE DE DADOS | SUPORTE DE TI) Tj
+T*
+(            51 99159-1976 | joaovitor.dslima14@gmail.com | Gravata\355 - RS | Portf\363lio: joaovitordslima14-netizen.github.io) Tj
+T*
+() Tj
+T*
+(PERFIL PROFISSIONAL) Tj
+T*
+( Profissional de Tecnologia da Informa\347\343o com experi\352ncia em desenvolvimento de software e sistemas, an\341lise de dados,) Tj
+T*
+( business intelligence e suporte t\351cnico, atuando em ambientes corporativos e projetos full stack. Direcionado a) Tj
+T*
+( oportunidades de Desenvolvedor de Software/Sistemas J\372nior ou Pleno, Ci\352ncia/An\341lise de Dados e Suporte de TI.) Tj
+T*
+( Hist\363rico de entregas que reduziram o tempo operacional em at\351 30% e otimizaram o acompanhamento de indicadores) Tj
+T*
+( estrat\351gicos em at\351 25%.) Tj
+T*
+( Conhecimentos em desenvolvimento back-end e front-end, APIs REST, bancos de dados relacionais, integra\347\343o de) Tj
+T*
+( sistemas, ETL, dashboards e atendimento a usu\341rios. T\351cnico em Desenvolvimento de Sistemas pelo SENAI-RS e) Tj
+T*
+( graduando em Ci\352ncia de Dados pela UniRitter.) Tj
+T*
+(COMPET\312NCIAS T\311CNICAS) Tj
+T*
+( \225 Desenvolvimento de software: Python, Java, JavaScript, TypeScript, PHP, C++, HTML/CSS, React, Node.js, Flask, APIs REST,) Tj
+T*
+( desenvolvimento full stack, back-end, front-end, integra\347\343o de sistemas, Git, testes e documenta\347\343o.) Tj
+T*
+( \225 Dados e BI: SQL, an\341lise e tratamento de dados, ETL, modelagem de dados, Data Warehouse, Power BI, DAX, dashboards, KPIs,) Tj
+T*
+( BigQuery, PostgreSQL, SQL Server e Excel avan\347ado.) Tj
+T*
+( \225 Suporte e infraestrutura de TI: suporte t\351cnico, atendimento ao usu\341rio, troubleshooting, resolu\347\343o de incidentes, Linux Server,) Tj
+T*
+( Microsoft Intune, Asterisk, impressoras Zebra/Lexmark e coletores ZHAZ.) Tj
+T*
+( \225 Ferramentas e m\351todos: Git, Render, Supabase, Scrum, Kanban, metodologias \341geis e documenta\347\343o t\351cnica.) Tj
+T*
+(EXPERI\312NCIA PROFISSIONAL) Tj
+T*
+(CD Americanas S.A. | Gravata\355, RS                                                                    Abr/2026 \226 Mai/2026) Tj
+T*
+( Analista de Suporte T.I. \226 Cobertura de F\351rias) Tj
+T*
+(Espectra Tecnologia | Canoas, RS                                                                     Out/2025 \226 Dez/2025) Tj
+T*
+( Desenvolvedor J\372nior) Tj
+T*
+(General Motors | Gravata\355, RS                                                                        Abr/2024 \226 Set/2025) Tj
+T*
+( Cotista T\351cnico em Desenvolvimento de Sistemas) Tj
+T*
+(PROJETOS E PORTF\323LIO) Tj
+T*
+( Barbearia Olimpios) Tj
+T*
+( Desenvolvimento full stack de plataforma de agendamento em Python, Flask, Flask-SocketIO, SQLAlchemy e PostgreSQL, com) Tj
+T*
+( versionamento em Git e hospedagem/deploy no Render.) Tj
+T*
+( Implementa cadastro, autentica\347\343o e redefini\347\343o de senha; escolha de barbeiro, servi\347o, data e hor\341rios dispon\355veis; painel) Tj
+T*
+( administrativo com filtros por profissional e data; atualiza\347\343o da agenda em tempo real; configura\347\343o de hor\341rios; e relat\363rios) Tj
+T*
+( mensais e anuais de atendimentos.) Tj
+T*
+( Gest\343o de Produ\347\343o e Estoque) Tj
+T*
+( Sistema de gest\343o industrial desenvolvido com Node.js, Express e PostgreSQL, com API REST e migra\347\365es versionadas.) Tj
+T*
+( Abrange produ\347\343o de lotes, cadastro e pesagem/repesagem de pe\347as, controle de saldo e movimenta\347\365es, reserva e libera\347\343o de) Tj
+T*
+( estoque, gest\343o de clientes e pedidos, finaliza\347\343o e cancelamento, etiquetas imprim\355veis e relat\363rios export\341veis em PDF e Excel.) Tj
+T*
+( SystemINV) Tj
+T*
+( Sistema de invent\341rio de almoxarifado com API em Node.js/Express e banco Microsoft SQL Server.) Tj
+T*
+( Gerencia cadastro de itens, entradas e baixas de estoque, hist\363rico de movimenta\347\365es e consultas para auditoria, al\351m de usu\341rios) Tj
+T*
+( com perfis de administrador e usu\341rio. Inclui autentica\347\343o, documenta\347\343o t\351cnica e guia do usu\341rio, com exporta\347\343o de hist\363ricos) Tj
+T*
+( em PDF e Excel.) Tj
+T*
+() Tj
+T*
+(FORMA\307\303O ACAD\312MICA) Tj
+T*
+(Bacharelado em Ci\352ncia de Dados | UniRitter                                                          Ago/2025 \226 2029 | Cursando) Tj
+T*
+(T\351cnico em Desenvolvimento de Sistemas | SENAI-RS                                                    Abr/2024 \226 Set/2025) Tj
+T*
+(Ensino M\351dio | Col\351gio Estadual Barbosa Rodrigues                                                    Mar/2021 \226 Dez/2024) Tj
+T*
+(CURSOS E CERTIFICA\307\325ES) Tj
+T*
+( \225 Power BI for Business 2.0 \226 Data Mundo | Jan/2024) Tj
+T*
+( \225 Big Data Fundamentos 3.0 \226 Data Science Academy) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 389 >>
+stream
+BT /F1 9.5 Tf 42 800 Td 13.2 TL
+( \225 Ingl\352s Intermedi\341rio \226 M\363dulo 1 | IFSul) Tj
+T*
+( \225 FIAP \226 Nano Course DevOps & Agile Culture | 60 horas | Set/2026) Tj
+T*
+( \225 FIAP \226 Nano Course Gest\343o de Infraestrutura de TI | 20 horas | Set/2026) Tj
+T*
+( \225 FIAP \226 Nano Course Cybersecurity | 120 horas | Set/2026) Tj
+T*
+( Disponibilidade: in\355cio imediato.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000344 00000 n 
+0000005279 00000 n 
+0000005405 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+5845
+%%EOF
