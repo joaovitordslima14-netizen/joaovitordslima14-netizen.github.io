@@ -1,0 +1,58 @@
+                             JOÃO VITOR DOS SANTOS LIMA
+            DESENVOLVIMENTO DE SOFTWARE | CIÊNCIA E ANÁLISE DE DADOS | SUPORTE DE TI
+            51 99159-1976 | joaovitor.dslima14@gmail.com | Gravataí - RS | Portfólio: joaovitordslima14-netizen.github.io
+
+PERFIL PROFISSIONAL
+ Profissional de Tecnologia da Informação com experiência em desenvolvimento de software e sistemas, análise de dados,
+ business intelligence e suporte técnico, atuando em ambientes corporativos e projetos full stack. Direcionado a
+ oportunidades de Desenvolvedor de Software/Sistemas Júnior ou Pleno, Ciência/Análise de Dados e Suporte de TI.
+ Histórico de entregas que reduziram o tempo operacional em até 30% e otimizaram o acompanhamento de indicadores
+ estratégicos em até 25%.
+ Conhecimentos em desenvolvimento back-end e front-end, APIs REST, bancos de dados relacionais, integração de
+ sistemas, ETL, dashboards e atendimento a usuários. Técnico em Desenvolvimento de Sistemas pelo SENAI-RS e
+ graduando em Ciência de Dados pela UniRitter.
+COMPETÊNCIAS TÉCNICAS
+ • Desenvolvimento de software: Python, Java, JavaScript, TypeScript, PHP, C++, HTML/CSS, React, Node.js, Flask, APIs REST,
+ desenvolvimento full stack, back-end, front-end, integração de sistemas, Git, testes e documentação.
+ • Dados e BI: SQL, análise e tratamento de dados, ETL, modelagem de dados, Data Warehouse, Power BI, DAX, dashboards, KPIs,
+ BigQuery, PostgreSQL, SQL Server e Excel avançado.
+ • Suporte e infraestrutura de TI: suporte técnico, atendimento ao usuário, troubleshooting, resolução de incidentes, Linux Server,
+ Microsoft Intune, Asterisk, impressoras Zebra/Lexmark e coletores ZHAZ.
+ • Ferramentas e métodos: Git, Render, Supabase, Scrum, Kanban, metodologias ágeis e documentação técnica.
+EXPERIÊNCIA PROFISSIONAL
+CD Americanas S.A. | Gravataí, RS                                                                    Abr/2026 – Mai/2026
+ Analista de Suporte T.I. — Cobertura de Férias
+Espectra Tecnologia | Canoas, RS                                                                     Out/2025 – Dez/2025
+ Desenvolvedor Júnior
+General Motors | Gravataí, RS                                                                        Abr/2024 – Set/2025
+ Cotista Técnico em Desenvolvimento de Sistemas
+PROJETOS E PORTFÓLIO
+ Barbearia Olimpios
+ Desenvolvimento full stack de plataforma de agendamento em Python, Flask, Flask-SocketIO, SQLAlchemy e PostgreSQL, com
+ versionamento em Git e hospedagem/deploy no Render.
+ Implementa cadastro, autenticação e redefinição de senha; escolha de barbeiro, serviço, data e horários disponíveis; painel
+ administrativo com filtros por profissional e data; atualização da agenda em tempo real; configuração de horários; e relatórios
+ mensais e anuais de atendimentos.
+ Gestão de Produção e Estoque
+ Sistema de gestão industrial desenvolvido com Node.js, Express e PostgreSQL, com API REST e migrações versionadas.
+ Abrange produção de lotes, cadastro e pesagem/repesagem de peças, controle de saldo e movimentações, reserva e liberação de
+ estoque, gestão de clientes e pedidos, finalização e cancelamento, etiquetas imprimíveis e relatórios exportáveis em PDF e Excel.
+ SystemINV
+ Sistema de inventário de almoxarifado com API em Node.js/Express e banco Microsoft SQL Server.
+ Gerencia cadastro de itens, entradas e baixas de estoque, histórico de movimentações e consultas para auditoria, além de usuários
+ com perfis de administrador e usuário. Inclui autenticação, documentação técnica e guia do usuário, com exportação de históricos
+ em PDF e Excel.
+
+FORMAÇÃO ACADÊMICA
+Bacharelado em Ciência de Dados | UniRitter                                                          Ago/2025 – 2029 | Cursando
+Técnico em Desenvolvimento de Sistemas | SENAI-RS                                                    Abr/2024 – Set/2025
+Ensino Médio | Colégio Estadual Barbosa Rodrigues                                                    Mar/2021 – Dez/2024
+CURSOS E CERTIFICAÇÕES
+ • Power BI for Business 2.0 — Data Mundo | Jan/2024
+ • Big Data Fundamentos 3.0 — Data Science Academy
+ • Inglês Intermediário — Módulo 1 | IFSul
+ • FIAP — Nano Course DevOps & Agile Culture | 60 horas | Set/2026
+ • FIAP — Nano Course Gestão de Infraestrutura de TI | 20 horas | Set/2026
+ • FIAP — Nano Course Cybersecurity | 120 horas | Set/2026
+ Disponibilidade: início imediato.
+
