@@ -1,11 +1,11 @@
 window.PROFILE = {
   name: "João Vitor Lima",
   fullName: "João Vitor dos Santos Lima",
-  role: "Desenvolvedor FullStack & Data Scientist",
+  role: "Desenvolvedor de Software & Analista de Dados",
   location: "Gravataí, Rio Grande do Sul · Brasil",
   tagline:
-    "Unindo desenvolvimento de software, dados e Business Intelligence para criar soluções que aumentam a eficiência dos processos e apoiam a tomada de decisão.",
-  openTo: "Aberto a oportunidades em Desenvolvimento de Software, Dados e BI",
+    "Desenvolvedor júnior com experiência em indústria (General Motors) e software corporativo: construo sistemas web, APIs e dashboards em Power BI que reduzem tempo de processo — −30% em relatórios e −25% em acompanhamento de indicadores.",
+  openTo: "Aberto a oportunidades Júnior em Desenvolvimento, Dados e BI · presencial em Porto Alegre e região ou remoto · início imediato",
   github: "https://github.com/joaovitordslima14-netizen",
   whatsapp: "https://wa.me/5551991591976?text=" + encodeURIComponent("Olá João Vitor, vi seu portfólio e gostaria de conversar."),
   phone: "+55 51 99159-1976",
@@ -13,10 +13,9 @@ window.PROFILE = {
 };
 
 window.ABOUT = [
-  "Profissional de Tecnologia da Informação com experiência em Desenvolvimento de Sistemas, Suporte de TI e Análise de Dados. Na General Motors, atuei no desenvolvimento e aprimoramento de soluções tecnológicas que geraram ganhos de eficiência nos processos internos.",
-  "Entre os principais resultados: um aplicativo interno que reduziu em 30% o tempo dos supervisores na leitura e digitalização de relatórios, e um dashboard em Power BI que reduziu em 25% o tempo de acompanhamento de indicadores de desempenho.",
-  "Na Espectra Tecnologia, desenvolvi APIs para integrações e dei manutenção e suporte a sistemas, resolvendo problemas de infraestrutura e telefonia com Asterisk e Linux. Tenho formação técnica em Análise e Desenvolvimento de Sistemas pelo SENAI-RS e curso Ciência de Dados na UniRitter.",
-  "Busco consolidar minha carreira em Desenvolvimento de Sistemas, Dados e Business Intelligence, unindo programação, análise e visualização de dados para entregar soluções que melhorem processos e decisões.",
+  "Desenvolvedor júnior e analista de dados em formação: técnico em Desenvolvimento de Sistemas pelo SENAI-RS (2025) e cursando Bacharelado em Ciência de Dados na UniRitter. Experiência em ambiente industrial na General Motors (1 ano e 6 meses), em software corporativo na Espectra Tecnologia e em suporte de TI na Americanas.",
+  "Na GM, entreguei um aplicativo interno que reduziu em 30% o tempo dos supervisores com relatórios de turno e um dashboard em Power BI que reduziu em 25% o tempo de acompanhamento de indicadores. Na Espectra, desenvolvi APIs REST, funcionalidades front e back-end e um dashboard de indicadores de SDR com coleta, limpeza e modelagem de dados.",
+  "Trabalho com Python, Java, JavaScript/TypeScript, React, Node.js, Flask, APIs REST, SQL (PostgreSQL e SQL Server), Power BI/DAX, ETL e Excel avançado. Construo sistemas completos — do banco de dados à interface — como mostram os projetos abaixo.",
 ];
 
 window.HIGHLIGHTS = [
@@ -28,18 +27,11 @@ window.HIGHLIGHTS = [
 
 window.EXPERIENCE = [
   {
-    role: "Auxiliar de Expedição I",
-    company: "Indústria de reciclagem de metais",
-    period: "set/2026 – atual",
-    type: "Tempo integral",
-    bullets: [],
-  },
-  {
     role: "Analista Field de Suporte de T.I (Cobertura de Férias)",
     company: "Americanas S.A.",
     period: "abr/2026 – mai/2026",
     type: "Temporário",
-    bullets: ["Suporte técnico e manutenção da infraestrutura tecnológica da unidade, com uso de Microsoft Intune."],
+    bullets: ["Suporte de TI field em centro de distribuição: impressoras Zebra, rede, Office, formatação e Microsoft Intune.", "Atendimento a usuários e manutenção da infraestrutura tecnológica da unidade."],
   },
   {
     role: "Desenvolvedor Júnior",
@@ -47,18 +39,21 @@ window.EXPERIENCE = [
     period: "out/2025 – dez/2025",
     type: "Tempo integral",
     bullets: [
-      "Desenvolvimento e manutenção de sistemas corporativos, com criação de APIs REST e integração entre serviços.",
+      "Desenvolvimento de novas funcionalidades e manutenção front-end e back-end de sistemas corporativos.",
+      "APIs REST e integrações entre serviços.",
+      "Dashboard em Power BI de indicadores de SDR: coleta em planilhas, limpeza, modelagem e visualização.",
       "Implementação de funcionalidades front-end e back-end.",
       "Resolução de problemas de infraestrutura e telefonia com Asterisk e Linux.",
     ],
   },
   {
-    role: "Aprendiz Técnico em Desenvolvimento de Sistemas",
+    role: "Cotista Técnico em Desenvolvimento de Sistemas",
     company: "General Motors",
     period: "abr/2024 – set/2025 · 1 ano e 6 meses",
-    type: "Aprendiz",
+    type: "Tempo integral",
     bullets: [
-      "Suporte às áreas de análise de dados, BI e desenvolvimento de soluções corporativas.",
+      "Backups de automatizações robóticas e suporte a Wi-Fi da planta.",
+      "Dashboards de manutenção preditiva e de indicadores de funcionários.",
       "Aplicativo interno que reduziu em 30% o tempo dos supervisores em leitura e digitalização de relatórios.",
       "Dashboard em Power BI que reduziu em 25% o tempo de acompanhamento de indicadores.",
     ],
@@ -73,26 +68,26 @@ window.EDUCATION = [
 
 window.SKILLS = {
   main: [
-    { name: "Power BI", level: 99 },
+    { name: "Power BI / DAX", level: 99 },
     { name: "Python", level: 95 },
-    { name: "Big Data", level: 90 },
-    { name: "DAX", level: 85 },
-    { name: "Cibersegurança", level: 85 },
+    { name: "SQL", level: 90 },
+    { name: "ETL", level: 85 },
+    { name: "React", level: 85 },
     { name: "JavaScript", level: 80 },
     { name: "PostgreSQL", level: 80 },
-    { name: "DevOps", level: 80 },
-    { name: "PHP", level: 75 },
-    { name: "Asterisk", level: 75 },
+    { name: "Node.js", level: 80 },
+    { name: "Java", level: 75 },
+    { name: "APIs REST", level: 75 },
 
   ],
   groups: [
     { title: "Dados e BI", items: [
-      { name: "Excel", level: 85 }, { name: "Excel VBA", level: 70 }, { name: "ETL", level: 75 },
-      { name: "MySQL", level: 70 }, { name: "Power Apps", level: 75 },
+      { name: "Excel", level: 85 }, { name: "ETL", level: 75 },
+      { name: "MySQL", level: 70 }, { name: "BigQuery", level: 75 }, { name: "Modelagem de dados", level: 75 },
     ] },
     { title: "Desenvolvimento", items: [
       { name: "HTML e CSS", level: 85 }, { name: "APIs REST", level: 70 },
-      { name: "Node.js", level: 75 }, { name: "React", level: 70 }, { name: "Java", level: 80 }, { name: "C#", level: 75 }, { name: "C++", level: 70 },
+      { name: "Node.js", level: 75 }, { name: "React", level: 70 }, { name: "Java", level: 80 }, { name: "TypeScript", level: 70 }, { name: "Flask", level: 70 },
     ] },
     { title: "Infraestrutura, processos e ferramentas", items: [
       { name: "Git", level: 85 }, { name: "Scrum e Kanban", level: 90 }, { name: "Linux", level: 85 }, { name: "Microsoft Intune", level: 90 },
@@ -101,9 +96,6 @@ window.SKILLS = {
   languages: [
     { name: "Português", note: "nativo" },
     { name: "Inglês", note: "intermediário" },
-    { name: "Espanhol", note: "básico" },
-    { name: "Francês", note: "básico" },
-    { name: "Italiano", note: "básico" },
   ],
 };
 

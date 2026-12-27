@@ -1,4 +1,4 @@
-﻿(() => {
+(() => {
   const P = window.PROFILE, list = window.PROJECTS;
   const $ = (s) => document.querySelector(s);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -19,9 +19,9 @@
 
   $("#experience").innerHTML = window.EXPERIENCE.map((e) => `<li><b>${esc(e.role)}</b><span class="co">${esc(e.company)} · ${esc(e.type)}</span><span>${esc(e.period)}</span>${e.bullets.length ? `<ul class="bl">${e.bullets.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>` : ""}</li>`).join("");
 
-  const bar = (s) => `<div class="bar-row skill-row"><span>${esc(s.name)}</span><div><i style="width:${s.level}%"></i></div><b>${s.level}%</b></div>`;
-  $("#main-skills").innerHTML = window.SKILLS.main.map((s) => `<div class="main-skill"><b>${s.level}%</b><span>${esc(s.name)}</span><div><i style="width:${s.level}%"></i></div></div>`).join("");
-  $("#skill-groups").innerHTML = window.SKILLS.groups.map((g) => `<div class="skill-group"><h4 class="sub">${esc(g.title)}</h4>${g.items.map(bar).join("")}</div>`).join("");
+  const bar = (s) => `<span class="tag-chip">${esc(s.name)}</span>`;
+  $("#main-skills").innerHTML = window.SKILLS.main.map((s) => `<span class="tag-chip main">${esc(s.name)}</span>`).join("");
+  $("#skill-groups").innerHTML = window.SKILLS.groups.map((g) => `<div class="skill-group"><h4 class="sub">${esc(g.title)}</h4><div class="chips">${g.items.map(bar).join("")}</div></div>`).join("");
   $("#languages").innerHTML = "<b>Idiomas:</b> " + window.SKILLS.languages.map((l) => `${esc(l.name)} (${esc(l.note)})`).join(" · ");
 
   $("#education").innerHTML = window.EDUCATION.map((e) => `<li><b>${esc(e.title)}</b><span class="co">${esc(e.place)}</span><span>${esc(e.period)}${e.note ? " · " + esc(e.note) : ""}</span><em class="${e.status === "Concluído" ? "done" : ""}">${esc(e.status)}</em>${e.img ? `<button class="diploma" data-zoom="${esc(e.img)}">Ver diploma</button>` : ""}</li>`).join("");
