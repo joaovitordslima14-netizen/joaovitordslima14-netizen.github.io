@@ -122,3 +122,42 @@ footer{text-align:center;padding:32px;color:var(--muted);border-top:1px solid va
 .tag-chip{display:inline-block;padding:6px 12px;border:1px solid rgba(255,255,255,.18);border-radius:999px;font-size:.92rem;line-height:1.2}
 .tag-chip.main{padding:8px 16px;font-size:1rem;font-weight:600;border-color:rgba(255,255,255,.35)}
 #main-skills{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+
+/* refinamento 2027-01: hierarquia, contraste, foco e mobile (identidade mantida) */
+:root{--muted:#aeb8c2;--panel:#13161b;--line:#2c323b}
+::selection{background:var(--gold);color:#0a0b0d}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--gold);color:#0a0b0d;padding:10px 16px;font-weight:700;z-index:60;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+section{scroll-margin-top:76px}
+h2{letter-spacing:-.01em;padding-bottom:10px;border-bottom:1px solid var(--line)}
+h2::after{content:"";display:block;width:56px;height:3px;background:var(--gold);border-radius:2px;margin-top:10px}
+.hero{padding-top:80px;padding-bottom:56px}
+.lead{color:#c3ccd6}
+.stats{gap:14px}
+.stats li{flex:1 1 200px;max-width:280px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+.stats b{line-height:1.1;margin-bottom:6px}
+.chip{transition:border-color .15s,color .15s,background .15s}
+.chip:hover{border-color:var(--gold);color:var(--text)}
+.chip .count{opacity:.75;font-size:.82em;margin-left:2px}
+.project{transition:border-color .15s}
+.project:hover{border-color:#3d4654}
+.project h3{line-height:1.2}
+.gallery:empty{display:none}
+.tag-chip{background:var(--panel)}
+.skill-group{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.timeline.big>li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 20px 14px 34px;margin-bottom:14px}
+.timeline.big>li::before{left:14px;top:26px}
+.timeline.big{border-left:0}
+.about p{font-size:1.02rem}
+@media(max-width:760px){
+  .top{flex-direction:column;align-items:flex-start;gap:8px;padding:12px 16px}
+  nav{display:flex;flex-wrap:wrap;gap:4px 16px}
+  nav a{margin-left:0;font-size:.92rem}
+  section{padding:48px 16px;scroll-margin-top:118px}
+  .hero{padding-top:44px}
+  .cta .btn{flex:1 1 44%;text-align:center;padding:12px 10px}
+  .stats li{flex-basis:44%}
+  .project{padding:20px 16px;gap:22px}
+  .wa-float{right:12px;bottom:12px;padding:10px 16px}
+}

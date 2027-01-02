@@ -77,6 +77,72 @@
       win("Gerenciar usuários", table(["Usuário", "Perfil", "Ações"], [
         ["admin", pill("Admin", "info"), "Redefinir senha"], ["user1", pill("Usuário", "ok"), "Redefinir senha"], ["user2", pill("Usuário", "ok"), "Remover"]])),
     ],
+    jlima: [
+      win("Método de trabalho", `<b>Software criado do zero, conforme a tua empresa</b>
+        <div class="field">1 · Acompanhar a rotina da empresa</div>
+        <div class="field">2 · Demonstração para validar com a equipe</div>
+        <div class="field">3 · Versão final com ajustes e suporte</div>
+        <div class="btn-fake">Pedir demonstração sem compromisso</div>`, "dark"),
+      win("O que a JLima constrói", table(["Frente", "Exemplo"], [
+        ["Gestão interna", "Estoque, pedidos e ordens de serviço"],
+        ["Automação", "Tarefas repetitivas fora da planilha"],
+        ["Dashboards", "Indicadores para decidir sem retrabalho"]]) +
+        `<p class="note">Integra ao sistema atual ou é um sistema completo.</p>`, "dark"),
+    ],
+    immortal: [
+      win("Setagem e lines", table(["Membro", "Setagem", "Line"], [
+        ["Membro A", pill("Nome | ID ok", "ok"), "PRIV"],
+        ["Membro B", pill("Nome | ID ok", "ok"), "EQP BALA"],
+        ["Membro C", pill("Duplicado recusado", "warn"), "—"]]), "dark"),
+      win("Painel web de configuração", `<b>Configurações por funcionalidade</b>
+        <div class="field">Categoria das salas de farm: <em>selecionável</em></div>
+        <div class="field">Avisos no PV: <em>somente opt-in</em></div>
+        <div class="field">Cargos de staff: <em>separados por função</em></div>
+        <div class="btn-fake">Salvar configurações</div>`, "dark"),
+    ],
+    limatech: [
+      win("Vitrine da loja", `<b>Eletrônicos e produtos gamer</b>
+        <div class="field">Buscar produto…</div>
+        <div class="slots"><div>Teclados</div><div class="on">Mouses</div><div>Áudio</div><div>Setup</div><div>Periféricos</div><div>Promoções</div></div>
+        <p class="note">Busca e categorias para achar rápido pelo celular.</p>`),
+      win("Checkout pelo WhatsApp", `<b>Resumo do pedido</b>
+        <div class="field">Itens e endereço: <em>preenchidos no checkout</em></div>
+        <div class="field">Pagamento no Pix: <em>5% de desconto</em></div>
+        <div class="btn-fake">Enviar pedido no WhatsApp</div>`),
+    ],
+    iacode: [
+      win("IACode no VS Code", `<b>Extensão de auxílio ao desenvolvimento</b>
+        <div class="field">Apps e sites, direto dentro do editor</div>
+        <div class="field">Gratuita · código público no GitHub</div>
+        <div class="field">TypeScript · VS Code Extension API</div>`, "dark"),
+    ],
+    mousedpi: [
+      win("Monitor de DPI", kpis([["1600", "DPI estimado do mouse"], ["1,50x", "ajuste fino no Windows"], ["2400", "sensibilidade efetiva"]]) +
+        `<div class="field">Calibração guiada: arrastar 2,54 cm no mousepad</div>
+         <div class="field">Atalhos globais para subir, descer ou zerar o ajuste</div>`, "dark"),
+    ],
+    vagas: [
+      win("Vagas ranqueadas pelo perfil", table(["Vaga", "Aderência", "Currículo"], [
+        ["Analista de Dados Jr", pill("Alta", "ok"), "Dados"],
+        ["Desenvolvedor Jr", pill("Média", "gold"), "Desenvolvedor"],
+        ["Suporte de TI", pill("Média", "gold"), "Suporte TI"]]) +
+        `<p class="note">Ranking por correspondência com as habilidades do currículo.</p>`),
+      win("Preferências de busca", `<b>Área, modalidade e localização</b>
+        <div class="field">Modalidade: <em>remoto ou presencial na região</em></div>
+        <div class="field">Currículos por conta, com habilidades detectadas</div>
+        <div class="btn-fake">Ver vagas ordenadas</div>`),
+    ],
+    contab: [
+      win("Fechamento mensal", table(["Categoria", "Tipo", "Situação"], [
+        ["Moradia", pill("Despesa", "gold"), "Lançada"],
+        ["Trabalho", pill("Receita", "ok"), "Lançada"],
+        ["Transporte", pill("Despesa", "gold"), "Lançada"]]) +
+        `<p class="note">Resumo do mês e histórico por período.</p>`),
+      win("Sincronização em nuvem", `<b>Dados acompanham o usuário</b>
+        <div class="field">Conta com login e dados isolados por usuário</div>
+        <div class="field">Funciona também com dados locais, sem nuvem</div>
+        <div class="btn-fake">Abrir o Contabtech</div>`),
+    ],
   };
 
   const mediaHtml = (m) => {
@@ -117,12 +183,12 @@
 
   const cats = ["Todos", ...new Set(list.map((p) => p.category))];
   const filters = $("#filters");
-  filters.innerHTML = cats.map((c, i) => `<button class="chip" role="tab" aria-selected="${i === 0}">${esc(c)}</button>`).join("");
+  filters.innerHTML = cats.map((c, i) => `<button class="chip" role="tab" data-cat="${esc(c)}" aria-selected="${i === 0}">${esc(c)} <span class="count">${c === "Todos" ? list.length : list.filter((p) => p.category === c).length}</span></button>`).join("");
   filters.addEventListener("click", (e) => {
     const b = e.target.closest(".chip");
     if (!b) return;
     filters.querySelectorAll(".chip").forEach((x) => x.setAttribute("aria-selected", x === b));
-    render(b.textContent);
+    render(b.dataset.cat);
   });
   render("Todos");
 

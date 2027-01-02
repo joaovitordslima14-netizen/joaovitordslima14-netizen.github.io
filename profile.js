@@ -16,12 +16,13 @@ window.ABOUT = [
   "Desenvolvedor júnior e analista de dados em formação: técnico em Desenvolvimento de Sistemas pelo SENAI-RS (2025) e cursando Bacharelado em Ciência de Dados na UniRitter. Experiência em ambiente industrial na General Motors (1 ano e 6 meses), em software corporativo na Espectra Tecnologia e em suporte de TI na Americanas.",
   "Na GM, entreguei um aplicativo interno que reduziu em 30% o tempo dos supervisores com relatórios de turno e um dashboard em Power BI que reduziu em 25% o tempo de acompanhamento de indicadores. Na Espectra, desenvolvi APIs REST, funcionalidades front e back-end e um dashboard de indicadores de SDR com coleta, limpeza e modelagem de dados.",
   "Trabalho com Python, Java, JavaScript/TypeScript, React, Node.js, Flask, APIs REST, SQL (PostgreSQL e SQL Server), Power BI/DAX, ETL e Excel avançado. Construo sistemas completos — do banco de dados à interface — como mostram os projetos abaixo.",
+  "Além do trabalho em empresas, construo produtos próprios: fundei a JLima, de softwares sob medida para empresas da região, mantenho um bot de Discord com painel web para uma comunidade gamer e desenvolvi loja virtual, extensão de VS Code e utilitários. É a mesma prática que levo para cada projeto: entender o problema, construir, colocar no ar e melhorar com o uso.",
 ];
 
 window.HIGHLIGHTS = [
   { value: "−30%", label: "tempo de leitura e digitalização de relatórios (app interno, GM)" },
   { value: "−25%", label: "tempo de acompanhamento de indicadores (dashboard Power BI, GM)" },
-  { value: "4", label: "sistemas completos construídos do banco à interface" },
+  { value: "11", label: "projetos construídos: sistemas, bot, loja, jogo e ferramentas" },
   { value: "6", label: "certificações em dados, DevOps, infraestrutura e segurança" },
 ];
 
@@ -68,29 +69,29 @@ window.EDUCATION = [
 
 window.SKILLS = {
   main: [
-    { name: "Power BI / DAX", level: 99 },
-    { name: "Python", level: 95 },
-    { name: "SQL", level: 90 },
-    { name: "ETL", level: 85 },
-    { name: "React", level: 85 },
-    { name: "JavaScript", level: 80 },
-    { name: "PostgreSQL", level: 80 },
-    { name: "Node.js", level: 80 },
-    { name: "Java", level: 75 },
-    { name: "APIs REST", level: 75 },
+    { name: "Power BI / DAX" },
+    { name: "Python" },
+    { name: "SQL" },
+    { name: "ETL" },
+    { name: "React" },
+    { name: "JavaScript" },
+    { name: "PostgreSQL" },
+    { name: "Node.js" },
+    { name: "Java" },
+    { name: "APIs REST" },
 
   ],
   groups: [
     { title: "Dados e BI", items: [
-      { name: "Excel", level: 85 }, { name: "ETL", level: 75 },
-      { name: "MySQL", level: 70 }, { name: "BigQuery", level: 75 }, { name: "Modelagem de dados", level: 75 },
+      { name: "Excel" }, { name: "ETL" },
+      { name: "MySQL" }, { name: "BigQuery" }, { name: "Modelagem de dados" },
     ] },
     { title: "Desenvolvimento", items: [
-      { name: "HTML e CSS", level: 85 }, { name: "APIs REST", level: 70 },
-      { name: "Node.js", level: 75 }, { name: "React", level: 70 }, { name: "Java", level: 80 }, { name: "TypeScript", level: 70 }, { name: "Flask", level: 70 },
+      { name: "HTML e CSS" }, { name: "APIs REST" },
+      { name: "Node.js" }, { name: "React" }, { name: "Java" }, { name: "TypeScript" }, { name: "Flask" }, { name: "Express" }, { name: "discord.js" },
     ] },
     { title: "Infraestrutura, processos e ferramentas", items: [
-      { name: "Git", level: 85 }, { name: "Scrum e Kanban", level: 90 }, { name: "Linux", level: 85 }, { name: "Microsoft Intune", level: 90 },
+      { name: "Git" }, { name: "Scrum e Kanban" }, { name: "Linux" }, { name: "Microsoft Intune" }, { name: "Supabase" }, { name: "Render" }, { name: "GitHub Pages" },
     ] },
   ],
   languages: [
