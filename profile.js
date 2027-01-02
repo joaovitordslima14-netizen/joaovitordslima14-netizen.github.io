@@ -16,13 +16,13 @@ window.ABOUT = [
   "Desenvolvedor júnior e analista de dados em formação: técnico em Desenvolvimento de Sistemas pelo SENAI-RS (2025) e cursando Bacharelado em Ciência de Dados na UniRitter. Experiência em ambiente industrial na General Motors (1 ano e 6 meses), em software corporativo na Espectra Tecnologia e em suporte de TI na Americanas.",
   "Na GM, entreguei um aplicativo interno que reduziu em 30% o tempo dos supervisores com relatórios de turno e um dashboard em Power BI que reduziu em 25% o tempo de acompanhamento de indicadores. Na Espectra, desenvolvi APIs REST, funcionalidades front e back-end e um dashboard de indicadores de SDR com coleta, limpeza e modelagem de dados.",
   "Trabalho com Python, Java, JavaScript/TypeScript, React, Node.js, Flask, APIs REST, SQL (PostgreSQL e SQL Server), Power BI/DAX, ETL e Excel avançado. Construo sistemas completos — do banco de dados à interface — como mostram os projetos abaixo.",
-  "Além do trabalho em empresas, construo produtos próprios: fundei a JLima, de softwares sob medida para empresas da região, mantenho um bot de Discord com painel web para uma comunidade gamer e desenvolvi loja virtual, extensão de VS Code e utilitários. É a mesma prática que levo para cada projeto: entender o problema, construir, colocar no ar e melhorar com o uso.",
+  "Além do trabalho em empresas, construo produtos próprios: fundei a JLima, de softwares sob medida para empresas da região, mantenho um bot de Discord com painel web para uma comunidade gamer e desenvolvi uma extensão de VS Code. É a mesma prática que levo para cada projeto: entender o problema, construir, colocar no ar e melhorar com o uso.",
 ];
 
 window.HIGHLIGHTS = [
   { value: "−30%", label: "tempo de leitura e digitalização de relatórios (app interno, GM)" },
   { value: "−25%", label: "tempo de acompanhamento de indicadores (dashboard Power BI, GM)" },
-  { value: "11", label: "projetos construídos: sistemas, bot, loja, jogo e ferramentas" },
+  { value: "9", label: "projetos construídos: sistemas, bot, jogo e ferramentas" },
   { value: "6", label: "certificações em dados, DevOps, infraestrutura e segurança" },
 ];
 

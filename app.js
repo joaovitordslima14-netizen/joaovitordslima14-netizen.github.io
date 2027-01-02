@@ -100,26 +100,11 @@
         <div class="field">Cargos de staff: <em>separados por função</em></div>
         <div class="btn-fake">Salvar configurações</div>`, "dark"),
     ],
-    limatech: [
-      win("Vitrine da loja", `<b>Eletrônicos e produtos gamer</b>
-        <div class="field">Buscar produto…</div>
-        <div class="slots"><div>Teclados</div><div class="on">Mouses</div><div>Áudio</div><div>Setup</div><div>Periféricos</div><div>Promoções</div></div>
-        <p class="note">Busca e categorias para achar rápido pelo celular.</p>`),
-      win("Checkout pelo WhatsApp", `<b>Resumo do pedido</b>
-        <div class="field">Itens e endereço: <em>preenchidos no checkout</em></div>
-        <div class="field">Pagamento no Pix: <em>5% de desconto</em></div>
-        <div class="btn-fake">Enviar pedido no WhatsApp</div>`),
-    ],
     iacode: [
       win("IACode no VS Code", `<b>Extensão de auxílio ao desenvolvimento</b>
         <div class="field">Apps e sites, direto dentro do editor</div>
         <div class="field">Gratuita · código público no GitHub</div>
         <div class="field">TypeScript · VS Code Extension API</div>`, "dark"),
-    ],
-    mousedpi: [
-      win("Monitor de DPI", kpis([["1600", "DPI estimado do mouse"], ["1,50x", "ajuste fino no Windows"], ["2400", "sensibilidade efetiva"]]) +
-        `<div class="field">Calibração guiada: arrastar 2,54 cm no mousepad</div>
-         <div class="field">Atalhos globais para subir, descer ou zerar o ajuste</div>`, "dark"),
     ],
     vagas: [
       win("Vagas ranqueadas pelo perfil", table(["Vaga", "Aderência", "Currículo"], [

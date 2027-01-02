@@ -9,7 +9,7 @@ window.PROJECTS = [
   {
     id: "jlima",
     title: "JLima — Softwares sob medida",
-    category: "Empresa e e-commerce",
+    category: "Software sob medida",
     kind: "Empresa própria · software sob medida",
     role: "Fundador e desenvolvedor: posicionamento, página de apresentação, prospecção e desenvolvimento dos sistemas.",
     summary:
@@ -193,33 +193,6 @@ window.PROJECTS = [
     media: [],
   },
   {
-    id: "lima-tech",
-    title: "LIMA Tech",
-    category: "Empresa e e-commerce",
-    kind: "Loja virtual",
-    role: "Desenvolvimento completo: vitrine, busca, checkout e painel do vendedor.",
-    summary:
-      "Loja virtual de eletrônicos e produtos gamer construída por mim: vitrine com busca e categorias, checkout que monta o pedido e abre o WhatsApp da loja, e painel para o vendedor acompanhar os pedidos.",
-    benefits: [
-      "Cliente encontra o produto por busca e categorias, sem rolar uma lista infinita",
-      "Pedido montado automaticamente e enviado pelo WhatsApp, sem digitar tudo de novo",
-      "Desconto no Pix aplicado no fechamento do pedido",
-      "Painel do vendedor para acompanhar os pedidos recebidos",
-      "Visual limpo e direto, pensado para vender pelo celular",
-    ],
-    features: [
-      "Vitrine de produtos com busca e filtro por categoria",
-      "Carrinho e checkout com endereço e forma de pagamento",
-      "Desconto de 5% no Pix",
-      "Envio do pedido formatado para o WhatsApp da loja",
-      "Painel do vendedor com os pedidos registrados",
-    ],
-    stack: ["HTML/CSS/JS", "GitHub Pages", "Render", "WhatsApp"],
-    link: { url: "https://joaovitordslima14-netizen.github.io/lima-tech/", label: "Abrir a loja" },
-    mock: "limatech",
-    media: [],
-  },
-  {
     id: "iacode",
     title: "IACode",
     category: "Automação e ferramentas",
@@ -240,32 +213,6 @@ window.PROJECTS = [
     stack: ["TypeScript", "VS Code Extension API", "GitHub"],
     link: { url: "https://github.com/joaovitordslima14-netizen/iacode", label: "Ver no GitHub" },
     mock: "iacode",
-    media: [],
-  },
-  {
-    id: "mouse-dpi",
-    title: "Mouse DPI — Monitor + Ajuste Fino",
-    category: "Automação e ferramentas",
-    kind: "Utilitário desktop (Windows)",
-    role: "Projeto autoral em Python: calibração guiada, ajuste de sensibilidade no Windows e atalhos globais.",
-    summary:
-      "Utilitário para mouses sem software do fabricante: estima o estágio de DPI atual por uma calibração guiada e aplica um ajuste fino de sensibilidade no Windows, somando ao DPI do mouse.",
-    benefits: [
-      "Mostra o estágio de DPI estimado de um mouse que não informa isso ao Windows",
-      "Sensibilidade intermediária que o botão de DPI não tem, via ajuste fino",
-      "Atalhos globais para subir, descer ou zerar o ajuste sem sair do jogo",
-      "Leve e sem dependências além do Python",
-    ],
-    features: [
-      "Calibração guiada arrastando o mouse uma distância conhecida",
-      "Exibição do DPI estimado e da sensibilidade efetiva",
-      "Ajuste fino da velocidade do ponteiro do Windows por cima do DPI do mouse",
-      "Atalhos globais de teclado para o ajuste",
-      "Estágios de DPI editáveis conforme o modelo do mouse",
-    ],
-    stack: ["Python", "tkinter", "Windows API"],
-    link: null,
-    mock: "mousedpi",
     media: [],
   },
   {
